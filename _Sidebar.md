@@ -1,4 +1,6 @@
-- [home](home)
+# Hyprtheme Wiki
+
+- [Home](home)
 - [Guides]()
-  - How to contribute your own themes
-  - The recipe to a good theme
+  - [Adding your theme]()
+  - [Theming 101]()
