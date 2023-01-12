@@ -32,18 +32,7 @@ Before submitting your theme, we would prefer that you test your theme configura
 
 ## Submitting your theme
 
-See [submitting your theme](submitting)
-
-
-
-
- 
-
-
-
-
-
-
+See [Adding your theme](adding)
 
 ## Why?
 todo
