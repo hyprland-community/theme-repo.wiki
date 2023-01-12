@@ -2,5 +2,5 @@
 
 - [Home](home)
 - [Guides]()
-  - [Adding your theme]()
   - [Theming 101]()
+  - [Adding your theme]()
